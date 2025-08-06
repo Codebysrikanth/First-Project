@@ -1,0 +1,235 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Acme", sans-serif;
+}
+
+body{
+    background-color: white;
+}
+
+.four{
+    font-weight: 600;
+    font-size: 2.5rem;
+    color:rgb(252, 2, 44);
+}
+
+.text-secondary{
+    color: rgb(108, 106, 106);
+
+}
+
+a{
+    font-size: 1em;
+    color: red;
+    text-decoration: none;
+}
+
+/* .dropdown-item{
+    color: rgb(108, 106, 106);
+} */
+
+.heading{
+    font-size: 1.5rem;
+    color: white;
+}
+
+input {
+    width: 250px;
+    border-radius: 10px;
+    height: 40px;
+    border: none;
+    padding: 10px;
+}
+
+.head {
+    color: white;
+    font-size:x-large;
+    font-weight:600;
+    animation-name: color;
+    animation-duration: 2s;
+    animation-timing-function: 0.2s ease-in-out;
+    animation-iteration-count: infinite;
+    cursor: pointer;
+}
+
+/* .bi-list{
+    font-size: 2rem;
+} */
+
+.fa{
+    color: white;
+    font-size: 1.6em;
+    padding: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+small{
+    color: rgb(183, 181, 181);
+}
+
+.down{
+    color: white;
+}
+
+.mb-0{
+    color: white;
+    font-size: 1em;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 250px;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--secondary);
+    transition: 0.5s;
+    z-index: 999;
+}
+
+/* *, *::before, *::after {
+    box-sizing: border-box;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+} */
+
+
+img{
+    border-radius: 50px;
+    width: 100%;
+    object-fit: cover;
+    padding: 2px;
+    border: 1px solid white;
+}
+
+
+table {
+    border-collapse: separate;
+    text-indent: initial;
+    border-spacing: 2px;
+}
+
+:root{
+    --primary: #EB1616;
+    --secondary: #191C24;
+    --light: #6C7293;
+    --dark: #000000;
+}
+
+thead {
+    display: table-header-group;
+    unicode-bidi: isolate;
+}
+
+tr {
+    display: table-row;
+    vertical-align: inherit;
+    unicode-bidi: isolate;
+    /* border-color: inherit; */
+}
+
+th {
+    text-align: -webkit-match-parent;
+}
+
+th {
+    display: table-cell;
+    vertical-align: inherit;
+    font-weight: bold;
+    text-align: -internal-center;
+    unicode-bidi: isolate;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+h6 {
+    display: block;
+    font-size: 0.67em;
+    margin-block-start: 2.33em;
+    margin-block-end: 2.33em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.bootstrap-datetimepicker-widget .table *{
+    border-bottom-width: 0px;
+}
+
+.bootstrap-datetimepicker-widget .table th {
+    font-weight: 500;
+}
+
+#spinner{
+    opacity: 0;
+    /* visibility: hidden; */
+    transition: opacity .5s ease-out, visibility .0s linear .5s;
+    transition-behavior: normal, normal;
+    transition-duration: 0.5s, 0s;
+    transition-timing-function: ease-out, linear;
+    transition-delay: 0s, 0.5s;
+    transition-property: opacity, visibility;
+    z-index: 99999;
+}
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+.content .navbar .dropdown-item {
+    color: var(--light);
+}
+
+.content {
+    margin-left: 250px;
+    min-height: 100vh;
+    background: var(--dark);
+    transition: 0.5s;
+}
+
+
+@media (max-width: 991.98px) {
+    .content {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+
+@media (max-width: 991.98px) {
+    .sidebar.open {
+        margin-left: 0;
+    }
+}
+@media (max-width: 991.98px) {
+    .sidebar {
+        margin-left: -250px;
+    }
+}
+
+
+@keyframes color {
+    from {
+        color: rgb(252, 2, 44);
+    }
+
+    to {
+        color:orange;
+    }
+    
+}
+/* .navbar-nav { position: fixed; left: 0; top: 0; bottom: 0; width: 150px; } */
